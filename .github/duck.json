@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    {
+      "name": "whisparr",
+      "repo": "Whisparr/whisparr-next",
+      "pattern": "^v\\d+\\.\\d+\\.\\d+(-[a-z]+\\.\\d+)?$",
+      "stripPattern": "^v",
+      "includePrereleases": true,
+      "assetPattern": "^Whisparr\\.[a-z]+\\.\\d+\\.\\d+\\.\\d+(-[a-z]+\\.\\d+)?\\.linux-x64\\.tar\\.gz$"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "whisparr": {
-    "version": "5.0.0-develop.450",
-    "url": "https://github.com/Whisparr/whisparr-next/releases/download/v5.0.0-develop.450/Whisparr.develop.5.0.0-develop.450.linux-x64.tar.gz",
-    "sha256": "0231c39cb2c2bf730922a7acbc086f3e678603eb45dccf6b9810f11a21c2a314"
+    "version": "5.0.0-develop.464",
+    "url": "https://github.com/Whisparr/whisparr-next/releases/download/v5.0.0-develop.464/Whisparr.develop.5.0.0-develop.464.linux-x64.tar.gz",
+    "sha256": "c839452cdfd4b9d025fe138546ba00941a9a49f70518cc2a34a29466d1fd5baa"
   }
 }
